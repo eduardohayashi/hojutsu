@@ -8,6 +8,6 @@ import { defineConfig } from 'astro/config';
 const emDesenvolvimento = process.argv.includes('dev');
 
 export default defineConfig({
-  site: process.env.SITE_URL ?? 'https://eduardohayashi.github.io',
-  base: process.env.BASE_PATH ?? (emDesenvolvimento ? '/' : '/hojutsu'),
+  site: process.env.SITE_URL ?? 'https://hojutsu.pt',
+  base: process.env.BASE_PATH ?? (emDesenvolvimento ? '/' : '/'),
 });
